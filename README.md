@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Week 4: E-commerce Sales Analysis
 
 A beginner-friendly data analysis project using **Python, Pandas, and Matplotlib**.
@@ -64,3 +65,6 @@ After running the program, take your own screenshots of:
 - **Pandas:** CSV loading, missing-value handling, duplicate removal, grouping, and summary calculations.
 - **Matplotlib:** Bar, line, and pie charts with titles and axis labels.
 - **Error handling:** Checks for missing files, missing columns, empty datasets, invalid data, and unexpected errors.
+=======
+# ecommerce-sales-analysis-week4
+>>>>>>> 57f7c59cbf5182d38a66a12f65ec47cbac2c0319
